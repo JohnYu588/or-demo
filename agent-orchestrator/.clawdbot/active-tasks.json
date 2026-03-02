@@ -1,0 +1,13 @@
+[
+  {
+    "id": "task-1772443353280",
+    "tmuxSession": "agent-task-1772443353280",
+    "agent": "codex",
+    "description": "测试登录功能",
+    "branch": "feat/测试登录功能",
+    "startedAt": 1772443355202,
+    "status": "running",
+    "notifyOnComplete": true,
+    "retryCount": 0
+  }
+]
